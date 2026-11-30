@@ -13,7 +13,7 @@
 |------|---------|-----------|--------|----------|
 | 🥇 | Winlator BrunoDev | 17.3M | `v11.2.0` | Winlator |
 | 🥈 | Citra (weihuoya) | 5.1M | `20251112` | Nintendo 3DS |
-| 🥉 | Adreno Tools Drivers | 5.0M | `v840` | Drivers |
+| 🥉 | Adreno Tools Drivers | 5.1M | `v840` | Drivers |
 | 4 | Vita3K Android | 4.4M | `v12` | PSVITA |
 | 5 | NetherSX2 Patch | 3.8M | `2.2n` | Emulator PS2 |
 | 6 | Cemu | 3.0M | `0.5` | Wii U Emulator |
@@ -23,35 +23,35 @@
 | 10 | NetherSX2 Classic | 1.6M | `2.2n` | Emulator PS2 |
 | 11 | Freedreno Turnip CI (StevenMXZ) | 1.2M | `v891.17` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
-| 13 | Flycast | 961.6K | `v2.7` | Sega Dreamcast |
-| 14 | GameNative | 934.0K | `v1.4.1` | GameNative |
-| 15 | RPCSX Android | 878.5K | `v20250425` | Emulator PS3 |
-| 16 | Winlator Coffincolors | 873.7K | `winlator_cmod_update_december_2025` | Winlator |
-| 17 | Freedreno Turnip CI (whitebelyash) | 808.2K | `tu_v32` | Drivers |
-| 18 | Dolphin MMJR2 VBI | 806.8K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 19 | Freedreno Turnip CI (Weab-chan) | 793.5K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | XoDos | 786.7K | `1.0.3-link` | PC Emulator |
-| 21 | Winlator Mali | 785.1K | `DXML_SUPPORT` | Winlator |
-| 22 | Winlator Afei | 745.8K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | X360 Mobile | 524.9K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
-| 24 | APS3e | 510.3K | `2.43` | Emulator PS3 |
-| 25 | Horizon Emu | 502.2K | `v4` | PC Emulator |
-| 26 | ARMSX2 | 435.0K | `nightly-20261129` | Emulator PS2 |
-| 27 | Star (fork) | 415.3K | `2.0` | Winlator |
-| 28 | BannerHub (The412Banner) | 410.6K | `v3.8.1` | GameHub |
-| 29 | Wb64dev | 307.9K | `v10.2` | Winlator |
-| 30 | hakuX | 304.6K | `v1.3.0` | Xbox |
-| 31 | NetherSX2-Turnip | 254.0K | `v0.7` | Emulator PS2 |
-| 32 | X1 BOX | 248.6K | `1.3.4` | Xbox |
-| 33 | ExaGear 302 | 191.3K | `v3.0.2.2-egw` | PC Emulator |
-| 34 | Winlator Bionic Stredohiri | 146.4K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 110.6K | `1.17.0` | All In One |
+| 13 | Flycast | 962.2K | `v2.7` | Sega Dreamcast |
+| 14 | GameNative | 935.5K | `v1.4.1` | GameNative |
+| 15 | RPCSX Android | 878.7K | `v20250425` | Emulator PS3 |
+| 16 | Winlator Coffincolors | 873.9K | `winlator_cmod_update_december_2025` | Winlator |
+| 17 | Freedreno Turnip CI (whitebelyash) | 809.6K | `tu_v32` | Drivers |
+| 18 | Dolphin MMJR2 VBI | 807.0K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 19 | Freedreno Turnip CI (Weab-chan) | 794.2K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | XoDos | 787.0K | `1.0.3-link` | PC Emulator |
+| 21 | Winlator Mali | 786.2K | `DXML_SUPPORT` | Winlator |
+| 22 | Winlator Afei | 745.9K | `10.1hotfix-Amod3fix2` | Winlator |
+| 23 | X360 Mobile | 526.1K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
+| 24 | APS3e | 510.7K | `2.43` | Emulator PS3 |
+| 25 | Horizon Emu | 502.3K | `v4` | PC Emulator |
+| 26 | ARMSX2 | 438.1K | `nightly-20261129` | Emulator PS2 |
+| 27 | Star (fork) | 420.1K | `2.0` | Winlator |
+| 28 | BannerHub (The412Banner) | 411.0K | `v3.8.1` | GameHub |
+| 29 | Wb64dev | 308.0K | `v10.2` | Winlator |
+| 30 | hakuX | 305.3K | `v1.3.0` | Xbox |
+| 31 | NetherSX2-Turnip | 254.2K | `v0.7` | Emulator PS2 |
+| 32 | X1 BOX | 249.3K | `1.3.4` | Xbox |
+| 33 | ExaGear 302 | 191.5K | `v3.0.2.2-egw` | PC Emulator |
+| 34 | Winlator Bionic Stredohiri | 146.5K | `26f65e9` | Winlator |
+| 35 | Lemuroid | 110.7K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 102.8K | `v11.1-hotfix2` | Winlator |
 | 37 | Pluvia | 100.7K | `v1.3.2` | PC Emulator |
 | 38 | Winlator Ref4ik (Drivers/Wine) | 97.5K | `V3` | Drivers |
 | 39 | Winlator Ref4ik | 97.5K | `V3` | Winlator |
-| 40 | Winlator X | 86.7K | `v3.0.1-beta` | Winlator |
-| 41 | Steamlator | 73.6K | `1.7` | Winlator |
+| 40 | Winlator X | 86.8K | `v3.0.1-beta` | Winlator |
+| 41 | Steamlator | 73.7K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.1K | `dev8` | Winlator |
 | 43 | Adrenotools Drivers (StevenMXZ) | 52.7K | `v849` | Drivers |
 | 44 | Winlator Honkon | 31.2K | `V11.1` | Winlator |
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-11-30T02:49:40.567Z_
+_Last auto-generated: 2026-11-30T12:48:13.409Z_
