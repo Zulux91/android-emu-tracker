@@ -23,35 +23,35 @@
 | 10 | NetherSX2 Classic | 1.6M | `2.2n` | Emulator PS2 |
 | 11 | Freedreno Turnip CI (StevenMXZ) | 1.2M | `v891.17` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
-| 13 | Flycast | 963.1K | `v2.7` | Sega Dreamcast |
-| 14 | GameNative | 937.0K | `v1.4.1` | GameNative |
-| 15 | RPCSX Android | 879.0K | `v20250425` | Emulator PS3 |
-| 16 | Winlator Coffincolors | 874.2K | `winlator_cmod_update_december_2025` | Winlator |
-| 17 | Freedreno Turnip CI (whitebelyash) | 811.6K | `tu_v32` | Drivers |
-| 18 | Dolphin MMJR2 VBI | 807.4K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 19 | Freedreno Turnip CI (Weab-chan) | 795.0K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | Winlator Mali | 787.9K | `DXML_SUPPORT` | Winlator |
-| 21 | XoDos | 787.3K | `1.0.3-link` | PC Emulator |
-| 22 | Winlator Afei | 746.1K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | X360 Mobile | 527.9K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
-| 24 | APS3e | 511.0K | `2.43` | Emulator PS3 |
-| 25 | Horizon Emu | 502.4K | `v4` | PC Emulator |
-| 26 | ARMSX2 | 441.8K | `nightly-20261129` | Emulator PS2 |
-| 27 | Star (fork) | 426.2K | `2.0` | Winlator |
-| 28 | BannerHub (The412Banner) | 411.6K | `v3.8.1` | GameHub |
-| 29 | Wb64dev | 308.2K | `v10.2` | Winlator |
-| 30 | hakuX | 306.2K | `v1.3.0` | Xbox |
-| 31 | NetherSX2-Turnip | 254.4K | `v0.7` | Emulator PS2 |
-| 32 | X1 BOX | 249.6K | `1.3.4` | Xbox |
-| 33 | ExaGear 302 | 191.7K | `v3.0.2.2-egw` | PC Emulator |
-| 34 | Winlator Bionic Stredohiri | 146.7K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 110.9K | `1.17.0` | All In One |
-| 36 | Winlator Ajay | 102.9K | `v11.1-hotfix2` | Winlator |
+| 13 | Flycast | 964.1K | `v2.7` | Sega Dreamcast |
+| 14 | GameNative | 939.2K | `v1.4.1` | GameNative |
+| 15 | RPCSX Android | 879.3K | `v20250425` | Emulator PS3 |
+| 16 | Winlator Coffincolors | 874.5K | `winlator_cmod_update_december_2025` | Winlator |
+| 17 | Freedreno Turnip CI (whitebelyash) | 814.3K | `tu_v32` | Drivers |
+| 18 | Dolphin MMJR2 VBI | 807.8K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 19 | Freedreno Turnip CI (Weab-chan) | 795.9K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | Winlator Mali | 790.0K | `DXML_SUPPORT` | Winlator |
+| 21 | XoDos | 787.8K | `1.0.3-link` | PC Emulator |
+| 22 | Winlator Afei | 746.3K | `10.1hotfix-Amod3fix2` | Winlator |
+| 23 | X360 Mobile | 529.9K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
+| 24 | APS3e | 511.5K | `2.43` | Emulator PS3 |
+| 25 | Horizon Emu | 502.6K | `v4` | PC Emulator |
+| 26 | Star (fork) | 434.5K | `2.0` | Winlator |
+| 27 | ARMSX2 | 431.1K | `3.0` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 412.4K | `v3.8.1` | GameHub |
+| 29 | Wb64dev | 308.4K | `v10.2` | Winlator |
+| 30 | hakuX | 307.5K | `v1.3.0` | Xbox |
+| 31 | NetherSX2-Turnip | 254.7K | `v0.7` | Emulator PS2 |
+| 32 | X1 BOX | 250.1K | `1.3.4` | Xbox |
+| 33 | ExaGear 302 | 192.0K | `v3.0.2.2-egw` | PC Emulator |
+| 34 | Winlator Bionic Stredohiri | 146.9K | `26f65e9` | Winlator |
+| 35 | Lemuroid | 111.2K | `1.17.0` | All In One |
+| 36 | Winlator Ajay | 103.0K | `v11.1-hotfix2` | Winlator |
 | 37 | Pluvia | 100.8K | `v1.3.2` | PC Emulator |
-| 38 | Winlator Ref4ik (Drivers/Wine) | 97.6K | `V3` | Drivers |
-| 39 | Winlator Ref4ik | 97.6K | `V3` | Winlator |
+| 38 | Winlator Ref4ik (Drivers/Wine) | 97.7K | `V3` | Drivers |
+| 39 | Winlator Ref4ik | 97.7K | `V3` | Winlator |
 | 40 | Winlator X | 86.8K | `v3.0.1-beta` | Winlator |
-| 41 | Steamlator | 73.7K | `1.7` | Winlator |
+| 41 | Steamlator | 73.8K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.1K | `dev8` | Winlator |
 | 43 | Adrenotools Drivers (StevenMXZ) | 52.7K | `v849` | Drivers |
 | 44 | Winlator Honkon | 31.2K | `V11.1` | Winlator |
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-01T03:27:31.654Z_
+_Last auto-generated: 2026-12-01T21:48:07.739Z_
