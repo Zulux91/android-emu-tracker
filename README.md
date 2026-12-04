@@ -2,7 +2,7 @@
 
 ![Auto-updated](https://img.shields.io/badge/auto--updated-hourly-26f7ff?style=flat-square)
 ![Projects](https://img.shields.io/badge/projects-60-9b5cff?style=flat-square)
-![Last update](https://img.shields.io/badge/updated-2026-12-03-9dff57?style=flat-square)
+![Last update](https://img.shields.io/badge/updated-2026-12-04-9dff57?style=flat-square)
 
 > Download statistics auto-fetched hourly from GitHub and Gitea release assets.
 > Deploy the static dashboard at `docs/` on GitHub Pages, Netlify, or Vercel.
@@ -21,35 +21,35 @@
 | 8 | Winlator Ludashi | 1.8M | `v5-0-h` | Winlator |
 | 9 | GameHub Lite (Producdevity) | 1.7M | `v5.1.8` | GameHub |
 | 10 | NetherSX2 Classic | 1.6M | `2.2n` | Emulator PS2 |
-| 11 | Freedreno Turnip CI (StevenMXZ) | 1.2M | `v891.17` | Drivers |
+| 11 | Freedreno Turnip CI (StevenMXZ) | 1.3M | `v891.17` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
-| 13 | Flycast | 966.8K | `v2.7` | Sega Dreamcast |
-| 14 | GameNative | 935.4K | `v1.4.2-prerelease` | GameNative |
-| 15 | RPCSX Android | 880.2K | `v20250425` | Emulator PS3 |
-| 16 | Winlator Coffincolors | 875.5K | `winlator_cmod_update_december_2025` | Winlator |
-| 17 | Freedreno Turnip CI (whitebelyash) | 820.8K | `tu_v32` | Drivers |
-| 18 | Dolphin MMJR2 VBI | 808.7K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 19 | Freedreno Turnip CI (Weab-chan) | 798.0K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | Winlator Mali | 794.4K | `DXML_SUPPORT` | Winlator |
-| 21 | XoDos | 788.8K | `1.0.3-link` | PC Emulator |
-| 22 | Winlator Afei | 746.8K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | X360 Mobile | 534.7K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
-| 24 | APS3e | 513.2K | `2.43` | Emulator PS3 |
-| 25 | Horizon Emu | 503.0K | `v4` | PC Emulator |
-| 26 | Star (fork) | 454.6K | `2.0` | Winlator |
-| 27 | ARMSX2 | 422.5K | `3.0.1` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 414.2K | `v3.8.1` | GameHub |
-| 29 | hakuX | 311.8K | `v1.3.0` | Xbox |
-| 30 | Wb64dev | 308.8K | `v10.2` | Winlator |
-| 31 | NetherSX2-Turnip | 255.6K | `v0.7` | Emulator PS2 |
-| 32 | X1 BOX | 252.8K | `1.3.4` | Xbox |
-| 33 | ExaGear 302 | 192.7K | `v3.0.2.2-egw` | PC Emulator |
-| 34 | Winlator Bionic Stredohiri | 147.3K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 111.9K | `1.17.0` | All In One |
+| 13 | Flycast | 967.9K | `v2.7` | Sega Dreamcast |
+| 14 | GameNative | 938.6K | `v1.4.2-prerelease` | GameNative |
+| 15 | RPCSX Android | 880.5K | `v20250425` | Emulator PS3 |
+| 16 | Winlator Coffincolors | 875.8K | `winlator_cmod_update_december_2025` | Winlator |
+| 17 | Freedreno Turnip CI (whitebelyash) | 822.8K | `tu_v32` | Drivers |
+| 18 | Dolphin MMJR2 VBI | 809.0K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 19 | Freedreno Turnip CI (Weab-chan) | 798.9K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | Winlator Mali | 795.7K | `DXML_SUPPORT` | Winlator |
+| 21 | XoDos | 789.1K | `1.0.3-link` | PC Emulator |
+| 22 | Winlator Afei | 746.9K | `10.1hotfix-Amod3fix2` | Winlator |
+| 23 | X360 Mobile | 536.2K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
+| 24 | APS3e | 513.8K | `2.43` | Emulator PS3 |
+| 25 | Horizon Emu | 503.1K | `v4` | PC Emulator |
+| 26 | Star (fork) | 461.5K | `2.0` | Winlator |
+| 27 | ARMSX2 | 430.2K | `3.0.1` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 414.8K | `v3.8.1` | GameHub |
+| 29 | hakuX | 313.4K | `v1.3.0` | Xbox |
+| 30 | Wb64dev | 309.0K | `v10.2` | Winlator |
+| 31 | NetherSX2-Turnip | 256.0K | `v0.7` | Emulator PS2 |
+| 32 | X1 BOX | 253.7K | `1.3.4` | Xbox |
+| 33 | ExaGear 302 | 192.9K | `v3.0.2.2-egw` | PC Emulator |
+| 34 | Winlator Bionic Stredohiri | 147.4K | `26f65e9` | Winlator |
+| 35 | Lemuroid | 112.1K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 103.1K | `v11.1-hotfix2` | Winlator |
 | 37 | Pluvia | 100.8K | `v1.3.2` | PC Emulator |
-| 38 | Winlator Ref4ik (Drivers/Wine) | 97.9K | `V3` | Drivers |
-| 39 | Winlator Ref4ik | 97.9K | `V3` | Winlator |
+| 38 | Winlator Ref4ik (Drivers/Wine) | 98.0K | `V3` | Drivers |
+| 39 | Winlator Ref4ik | 98.0K | `V3` | Winlator |
 | 40 | Winlator X | 86.9K | `v3.0.1-beta` | Winlator |
 | 41 | Steamlator | 74.0K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.2K | `dev8` | Winlator |
@@ -70,7 +70,7 @@
 | 57 | Winlator Brasil | 0 | `—` | Winlator |
 | 58 | MiceWine | 0 | `—` | PC Emulator |
 | 59 | Eden Emulator | 0 | `v0.2.1` | Nintendo Switch Emulator |
-| 60 | Eden Emulator Nightly | 0 | `v1795995219.ef22d01ad2` | Nintendo Switch Emulator |
+| 60 | Eden Emulator Nightly | 0 | `v1796325034.4ddefde5e1` | Nintendo Switch Emulator |
 
 ## Setup
 
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-03T18:58:45.749Z_
+_Last auto-generated: 2026-12-04T09:52:32.770Z_
