@@ -2,7 +2,7 @@
 
 ![Auto-updated](https://img.shields.io/badge/auto--updated-hourly-26f7ff?style=flat-square)
 ![Projects](https://img.shields.io/badge/projects-60-9b5cff?style=flat-square)
-![Last update](https://img.shields.io/badge/updated-2026-12-06-9dff57?style=flat-square)
+![Last update](https://img.shields.io/badge/updated-2026-12-07-9dff57?style=flat-square)
 
 > Download statistics auto-fetched hourly from GitHub and Gitea release assets.
 > Deploy the static dashboard at `docs/` on GitHub Pages, Netlify, or Vercel.
@@ -23,29 +23,29 @@
 | 10 | NetherSX2 Classic | 1.6M | `2.2n` | Emulator PS2 |
 | 11 | Freedreno Turnip CI (StevenMXZ) | 1.3M | `v891.17` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
-| 13 | Flycast | 973.0K | `v2.7` | Sega Dreamcast |
-| 14 | GameNative | 949.8K | `v1.4.2-prerelease` | GameNative |
-| 15 | RPCSX Android | 882.0K | `v20250425` | Emulator PS3 |
-| 16 | Winlator Coffincolors | 877.4K | `winlator_cmod_update_december_2025` | Winlator |
-| 17 | Freedreno Turnip CI (whitebelyash) | 831.5K | `tu_v32` | Drivers |
-| 18 | Dolphin MMJR2 VBI | 810.6K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 19 | Winlator Mali | 802.5K | `DXML_SUPPORT` | Winlator |
-| 20 | Freedreno Turnip CI (Weab-chan) | 802.2K | `25.3.0-devel_bbdd688` | Drivers |
-| 21 | XoDos | 790.7K | `1.0.3-link` | PC Emulator |
-| 22 | Winlator Afei | 747.5K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | X360 Mobile | 543.4K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
-| 24 | APS3e | 516.4K | `2.43` | Emulator PS3 |
-| 25 | Horizon Emu | 503.6K | `v4` | PC Emulator |
-| 26 | Star (fork) | 492.9K | `2.0` | Winlator |
-| 27 | ARMSX2 | 425.7K | `nightly-20261205` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 417.6K | `v3.8.1` | GameHub |
-| 29 | hakuX | 319.7K | `v1.3.0` | Xbox |
-| 30 | Wb64dev | 309.7K | `v10.2` | Winlator |
-| 31 | NetherSX2-Turnip | 257.6K | `v0.7` | Emulator PS2 |
-| 32 | X1 BOX | 257.1K | `1.3.4` | Xbox |
-| 33 | ExaGear 302 | 194.0K | `v3.0.2.2-egw` | PC Emulator |
+| 13 | Flycast | 973.5K | `v2.7` | Sega Dreamcast |
+| 14 | GameNative | 950.7K | `v1.4.2-prerelease` | GameNative |
+| 15 | RPCSX Android | 882.1K | `v20250425` | Emulator PS3 |
+| 16 | Winlator Coffincolors | 877.5K | `winlator_cmod_update_december_2025` | Winlator |
+| 17 | Freedreno Turnip CI (whitebelyash) | 832.3K | `tu_v32` | Drivers |
+| 18 | Dolphin MMJR2 VBI | 810.7K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 19 | Winlator Mali | 803.0K | `DXML_SUPPORT` | Winlator |
+| 20 | Freedreno Turnip CI (Weab-chan) | 802.5K | `25.3.0-devel_bbdd688` | Drivers |
+| 21 | XoDos | 790.8K | `1.0.3-link` | PC Emulator |
+| 22 | Winlator Afei | 747.6K | `10.1hotfix-Amod3fix2` | Winlator |
+| 23 | X360 Mobile | 544.1K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
+| 24 | APS3e | 516.7K | `2.43` | Emulator PS3 |
+| 25 | Horizon Emu | 503.7K | `v4` | PC Emulator |
+| 26 | Star (fork) | 495.3K | `2.0` | Winlator |
+| 27 | ARMSX2 | 428.7K | `nightly-20261205` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 417.8K | `v3.8.1` | GameHub |
+| 29 | hakuX | 320.4K | `v1.3.0` | Xbox |
+| 30 | Wb64dev | 309.8K | `v10.2` | Winlator |
+| 31 | NetherSX2-Turnip | 257.7K | `v0.7` | Emulator PS2 |
+| 32 | X1 BOX | 257.4K | `1.3.4` | Xbox |
+| 33 | ExaGear 302 | 194.1K | `v3.0.2.2-egw` | PC Emulator |
 | 34 | Winlator Bionic Stredohiri | 148.1K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 113.3K | `1.17.0` | All In One |
+| 35 | Lemuroid | 113.4K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 103.4K | `v11.1-hotfix2` | Winlator |
 | 37 | Pluvia | 100.9K | `v1.3.2` | PC Emulator |
 | 38 | Winlator Ref4ik (Drivers/Wine) | 98.5K | `v4` | Drivers |
@@ -70,7 +70,7 @@
 | 57 | Winlator Brasil | 0 | `—` | Winlator |
 | 58 | MiceWine | 0 | `—` | PC Emulator |
 | 59 | Eden Emulator | 0 | `v0.2.1` | Nintendo Switch Emulator |
-| 60 | Eden Emulator Nightly | 0 | `v1796513960.8caacfe80d` | Nintendo Switch Emulator |
+| 60 | Eden Emulator Nightly | 0 | `v1796600790.a792d808f4` | Nintendo Switch Emulator |
 
 ## Setup
 
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-06T23:30:39.259Z_
+_Last auto-generated: 2026-12-07T05:44:09.723Z_
