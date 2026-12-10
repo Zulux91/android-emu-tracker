@@ -2,7 +2,7 @@
 
 ![Auto-updated](https://img.shields.io/badge/auto--updated-hourly-26f7ff?style=flat-square)
 ![Projects](https://img.shields.io/badge/projects-60-9b5cff?style=flat-square)
-![Last update](https://img.shields.io/badge/updated-2026-12-09-9dff57?style=flat-square)
+![Last update](https://img.shields.io/badge/updated-2026-12-10-9dff57?style=flat-square)
 
 > Download statistics auto-fetched hourly from GitHub and Gitea release assets.
 > Deploy the static dashboard at `docs/` on GitHub Pages, Netlify, or Vercel.
@@ -12,59 +12,59 @@
 | Rank | Project | Downloads | Latest | Category |
 |------|---------|-----------|--------|----------|
 | 🥇 | Winlator BrunoDev | 17.5M | `v11.2.0` | Winlator |
-| 🥈 | Adreno Tools Drivers | 5.2M | `v840` | Drivers |
+| 🥈 | Adreno Tools Drivers | 5.3M | `v840` | Drivers |
 | 🥉 | Citra (weihuoya) | 5.2M | `20251112` | Nintendo 3DS |
 | 4 | Vita3K Android | 4.4M | `v12` | PSVITA |
 | 5 | NetherSX2 Patch | 3.8M | `2.2n` | Emulator PS2 |
 | 6 | Cemu | 3.0M | `0.5` | Wii U Emulator |
-| 7 | Azahar | 2.0M | `2127.1` | Nintendo 3DS |
-| 8 | Winlator Ludashi | 1.8M | `v5-0-h` | Winlator |
+| 7 | Azahar | 2.1M | `2127.1` | Nintendo 3DS |
+| 8 | Winlator Ludashi | 1.9M | `v5-0-h` | Winlator |
 | 9 | GameHub Lite (Producdevity) | 1.8M | `v5.1.8` | GameHub |
 | 10 | NetherSX2 Classic | 1.6M | `2.2n` | Emulator PS2 |
 | 11 | Freedreno Turnip CI (StevenMXZ) | 1.3M | `v891.17` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
-| 13 | Flycast | 978.0K | `v2.7` | Sega Dreamcast |
-| 14 | GameNative | 937.7K | `v1.4.2` | GameNative |
-| 15 | RPCSX Android | 883.4K | `v20250425` | Emulator PS3 |
-| 16 | Winlator Coffincolors | 878.9K | `winlator_cmod_update_december_2025` | Winlator |
-| 17 | Freedreno Turnip CI (whitebelyash) | 839.6K | `tu_v32` | Drivers |
-| 18 | Dolphin MMJR2 VBI | 812.1K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 19 | Winlator Mali | 809.0K | `DXML_SUPPORT` | Winlator |
-| 20 | Freedreno Turnip CI (Weab-chan) | 805.1K | `25.3.0-devel_bbdd688` | Drivers |
-| 21 | XoDos | 792.0K | `1.0.3-link` | PC Emulator |
-| 22 | Winlator Afei | 748.1K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | X360 Mobile | 550.3K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
-| 24 | APS3e | 522.4K | `2.44` | Emulator PS3 |
-| 25 | Star (fork) | 519.5K | `2.0` | Winlator |
-| 26 | Horizon Emu | 504.2K | `v4` | PC Emulator |
-| 27 | ARMSX2 | 452.6K | `nightly-20261208` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 420.0K | `v3.8.1` | GameHub |
-| 29 | hakuX | 325.9K | `v1.3.0` | Xbox |
-| 30 | Wb64dev | 310.4K | `v10.2` | Winlator |
-| 31 | X1 BOX | 260.1K | `1.3.4` | Xbox |
-| 32 | NetherSX2-Turnip | 259.0K | `v0.7` | Emulator PS2 |
-| 33 | ExaGear 302 | 195.1K | `v3.0.2.2-egw` | PC Emulator |
-| 34 | Winlator Bionic Stredohiri | 148.7K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 114.4K | `1.17.0` | All In One |
+| 13 | Flycast | 979.2K | `v2.7` | Sega Dreamcast |
+| 14 | GameNative | 941.6K | `v1.4.2` | GameNative |
+| 15 | RPCSX Android | 883.7K | `v20250425` | Emulator PS3 |
+| 16 | Winlator Coffincolors | 879.2K | `winlator_cmod_update_december_2025` | Winlator |
+| 17 | Freedreno Turnip CI (whitebelyash) | 841.1K | `tu_v32` | Drivers |
+| 18 | Dolphin MMJR2 VBI | 812.5K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 19 | Winlator Mali | 810.2K | `DXML_SUPPORT` | Winlator |
+| 20 | Freedreno Turnip CI (Weab-chan) | 805.6K | `25.3.0-devel_bbdd688` | Drivers |
+| 21 | XoDos | 792.2K | `1.0.3-link` | PC Emulator |
+| 22 | Winlator Afei | 748.2K | `10.1hotfix-Amod3fix2` | Winlator |
+| 23 | X360 Mobile | 551.9K | `v0.6.6+1c45825e5.11658` | Xbox 360 |
+| 24 | APS3e | 525.2K | `2.44` | Emulator PS3 |
+| 25 | Star (fork) | 523.5K | `2.0` | Winlator |
+| 26 | Horizon Emu | 504.3K | `v4` | PC Emulator |
+| 27 | ARMSX2 | 457.4K | `nightly-20261210` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 420.5K | `v3.8.1` | GameHub |
+| 29 | hakuX | 327.4K | `v1.3.0` | Xbox |
+| 30 | Wb64dev | 310.5K | `v10.2` | Winlator |
+| 31 | X1 BOX | 260.7K | `1.3.4` | Xbox |
+| 32 | NetherSX2-Turnip | 259.4K | `v0.7` | Emulator PS2 |
+| 33 | ExaGear 302 | 195.2K | `v3.0.2.2-egw` | PC Emulator |
+| 34 | Winlator Bionic Stredohiri | 148.8K | `26f65e9` | Winlator |
+| 35 | Lemuroid | 114.6K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 103.6K | `v11.1-hotfix2` | Winlator |
 | 37 | Pluvia | 100.9K | `v1.3.2` | PC Emulator |
-| 38 | Winlator Ref4ik (Drivers/Wine) | 99.1K | `v4.1` | Drivers |
-| 39 | Winlator Ref4ik | 99.1K | `v4.1` | Winlator |
+| 38 | Winlator Ref4ik (Drivers/Wine) | 99.2K | `v4.1` | Drivers |
+| 39 | Winlator Ref4ik | 99.2K | `v4.1` | Winlator |
 | 40 | Winlator X | 87.1K | `v3.0.1-beta` | Winlator |
 | 41 | Steamlator | 74.6K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.3K | `dev8` | Winlator |
 | 43 | Adrenotools Drivers (StevenMXZ) | 52.9K | `v849` | Drivers |
 | 44 | Winlator Honkon | 31.3K | `V11.1` | Winlator |
 | 45 | Mobox Patched | 22.4K | `Mobox_Patched_3.0` | PC Emulator |
-| 46 | Winlator XR | 13.8K | `winlatorxr_dawn42` | Winlator |
+| 46 | Winlator XR | 13.9K | `winlatorxr_dawn42` | Winlator |
 | 47 | GameHub Lite (ItzDFPlayer) | 8.5K | `5.3.5-v2` | GameHub |
 | 48 | WinNative (fork) | 6.3K | `build-2026-06-20` | Winlator |
 | 49 | Upload Grave | 4.1K | `xclipse` | Drivers |
 | 50 | StevenMXZ Contents Cmod | 2.6K | `1.2.0` | Drivers |
 | 51 | Winlator Bionic Alexoqool | 2.3K | `2026-05-03` | Winlator |
 | 52 | Winlator Bionic duckyduckG | 1.3K | `8de79b1` | Winlator |
-| 53 | GameHub Lite (J4MCU-builds) | 727 | `V5.1.3` | GameHub |
-| 54 | Winlator Xmod | 557 | `Winlator_xmox_1.1.0` | Winlator |
+| 53 | GameHub Lite (J4MCU-builds) | 728 | `V5.1.3` | GameHub |
+| 54 | Winlator Xmod | 559 | `Winlator_xmox_1.1.0` | Winlator |
 | 55 | GameNative Performance | 0 | `—` | GameNative |
 | 56 | Winlator Bionic cjxyz | 0 | `—` | Winlator |
 | 57 | Winlator Brasil | 0 | `—` | Winlator |
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-09T17:43:19.042Z_
+_Last auto-generated: 2026-12-10T07:17:08.188Z_
