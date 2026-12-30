@@ -25,38 +25,38 @@
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
 | 13 | GameNative | 1.0M | `v1.4.3-prerelease` | GameNative |
 | 14 | Flycast | 1.0M | `v2.7` | Sega Dreamcast |
-| 15 | RPCSX Android | 894.5K | `v20250425` | Emulator PS3 |
-| 16 | Winlator Coffincolors | 890.2K | `winlator_cmod_update_december_2025` | Winlator |
-| 17 | Freedreno Turnip CI (whitebelyash) | 889.7K | `tu_v32` | Drivers |
-| 18 | Winlator Mali | 850.3K | `DXML_SUPPORT` | Winlator |
-| 19 | Freedreno Turnip CI (Weab-chan) | 824.8K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | Dolphin MMJR2 VBI | 823.8K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 21 | XoDos | 801.3K | `ark-2` | PC Emulator |
+| 15 | RPCSX Android | 894.7K | `v20250425` | Emulator PS3 |
+| 16 | Freedreno Turnip CI (whitebelyash) | 890.9K | `tu_v32` | Drivers |
+| 17 | Winlator Coffincolors | 890.5K | `winlator_cmod_update_december_2025` | Winlator |
+| 18 | Winlator Mali | 850.9K | `DXML_SUPPORT` | Winlator |
+| 19 | Freedreno Turnip CI (Weab-chan) | 825.8K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | Dolphin MMJR2 VBI | 824.0K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 21 | XoDos | 801.6K | `ark-2` | PC Emulator |
 | 22 | Winlator Afei | 752.4K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | Star (fork) | 694.8K | `2.0` | Winlator |
-| 24 | APS3e | 567.7K | `2.44` | Emulator PS3 |
-| 25 | X360 Mobile | 545.4K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
-| 26 | Horizon Emu | 507.4K | `v4` | PC Emulator |
-| 27 | ARMSX2 | 488.4K | `nightly-20261229` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 436.1K | `v3.8.1` | GameHub |
-| 29 | hakuX | 372.8K | `v1.3.0` | Xbox |
-| 30 | Wb64dev | 315.5K | `v10.2` | Winlator |
-| 31 | X1 BOX | 301.9K | `1.3.6` | Xbox |
-| 32 | NetherSX2-Turnip | 270.5K | `v0.7` | Emulator PS2 |
-| 33 | ExaGear 302 | 199.0K | `v3.0.2.2-egw` | PC Emulator |
-| 34 | Winlator Bionic Stredohiri | 152.9K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 125.9K | `1.17.0` | All In One |
+| 23 | Star (fork) | 697.5K | `2.0` | Winlator |
+| 24 | APS3e | 568.1K | `2.44` | Emulator PS3 |
+| 25 | X360 Mobile | 546.1K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
+| 26 | Horizon Emu | 507.5K | `v4` | PC Emulator |
+| 27 | ARMSX2 | 487.6K | `nightly-20261230` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 436.4K | `v3.8.1` | GameHub |
+| 29 | hakuX | 373.5K | `v1.3.0` | Xbox |
+| 30 | Wb64dev | 315.6K | `v10.2` | Winlator |
+| 31 | X1 BOX | 302.2K | `1.3.6` | Xbox |
+| 32 | NetherSX2-Turnip | 270.7K | `v0.7` | Emulator PS2 |
+| 33 | ExaGear 302 | 199.1K | `v3.0.2.2-egw` | PC Emulator |
+| 34 | Winlator Bionic Stredohiri | 153.0K | `26f65e9` | Winlator |
+| 35 | Lemuroid | 126.2K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 105.2K | `v11.1-hotfix2` | Winlator |
-| 37 | Pluvia | 101.4K | `v1.3.2` | PC Emulator |
-| 38 | Winlator Ref4ik (Drivers/Wine) | 101.4K | `v5` | Drivers |
-| 39 | Winlator Ref4ik | 101.4K | `v5` | Winlator |
-| 40 | Winlator X | 87.8K | `v3.0.1-beta` | Winlator |
+| 37 | Winlator Ref4ik (Drivers/Wine) | 101.4K | `v5` | Drivers |
+| 38 | Winlator Ref4ik | 101.4K | `v5` | Winlator |
+| 39 | Pluvia | 101.4K | `v1.3.2` | PC Emulator |
+| 40 | Winlator X | 87.9K | `v3.0.1-beta` | Winlator |
 | 41 | Steamlator | 76.6K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.7K | `dev8` | Winlator |
 | 43 | Adrenotools Drivers (StevenMXZ) | 53.3K | `v849` | Drivers |
 | 44 | Winlator Honkon | 31.5K | `V11.1` | Winlator |
 | 45 | Mobox Patched | 22.6K | `Mobox_Patched_3.0` | PC Emulator |
-| 46 | Winlator XR | 16.8K | `winlatorxr_dawn42` | Winlator |
+| 46 | Winlator XR | 16.9K | `winlatorxr_dawn42` | Winlator |
 | 47 | GameHub Lite (ItzDFPlayer) | 8.6K | `5.3.5-v2` | GameHub |
 | 48 | WinNative (fork) | 6.5K | `build-2026-06-20` | Winlator |
 | 49 | Upload Grave | 4.1K | `xclipse` | Drivers |
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-30T11:01:32.181Z_
+_Last auto-generated: 2026-12-30T18:37:25.878Z_
