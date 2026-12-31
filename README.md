@@ -17,41 +17,41 @@
 | 4 | Vita3K Android | 4.4M | `v12` | PSVITA |
 | 5 | NetherSX2 Patch | 3.9M | `2.2n` | Emulator PS2 |
 | 6 | Cemu | 3.1M | `0.5` | Wii U Emulator |
-| 7 | Azahar | 2.5M | `2128.0-alpha1` | Nintendo 3DS |
+| 7 | Azahar | 2.5M | `2128.0-alpha2` | Nintendo 3DS |
 | 8 | Winlator Ludashi | 1.9M | `5.1` | Winlator |
 | 9 | GameHub Lite (Producdevity) | 1.8M | `v5.1.8` | GameHub |
 | 10 | NetherSX2 Classic | 1.7M | `2.2n` | Emulator PS2 |
 | 11 | Freedreno Turnip CI (StevenMXZ) | 1.6M | `v27.0.0-R4-patch` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
-| 13 | GameNative | 1.0M | `v1.4.3-prerelease` | GameNative |
-| 14 | Flycast | 1.0M | `v2.7` | Sega Dreamcast |
-| 15 | RPCSX Android | 895.1K | `v20250425` | Emulator PS3 |
-| 16 | Freedreno Turnip CI (whitebelyash) | 893.3K | `tu_v32` | Drivers |
-| 17 | Winlator Coffincolors | 890.9K | `winlator_cmod_update_december_2025` | Winlator |
-| 18 | Winlator Mali | 852.2K | `DXML_SUPPORT` | Winlator |
-| 19 | Freedreno Turnip CI (Weab-chan) | 827.5K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | Dolphin MMJR2 VBI | 824.5K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 21 | XoDos | 801.9K | `ark-2` | PC Emulator |
+| 13 | Flycast | 1.0M | `v2.7` | Sega Dreamcast |
+| 14 | GameNative | 949.4K | `v1.4.3` | GameNative |
+| 15 | RPCSX Android | 895.2K | `v20250425` | Emulator PS3 |
+| 16 | Freedreno Turnip CI (whitebelyash) | 894.1K | `tu_v32` | Drivers |
+| 17 | Winlator Coffincolors | 891.1K | `winlator_cmod_update_december_2025` | Winlator |
+| 18 | Winlator Mali | 852.7K | `DXML_SUPPORT` | Winlator |
+| 19 | Freedreno Turnip CI (Weab-chan) | 828.1K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | Dolphin MMJR2 VBI | 824.7K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 21 | XoDos | 802.1K | `ark-2` | PC Emulator |
 | 22 | Winlator Afei | 752.6K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | Star (fork) | 704.6K | `2.0` | Winlator |
-| 24 | APS3e | 569.2K | `2.44` | Emulator PS3 |
-| 25 | X360 Mobile | 548.1K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
+| 23 | Star (fork) | 706.5K | `2.0` | Winlator |
+| 24 | APS3e | 569.6K | `2.44` | Emulator PS3 |
+| 25 | X360 Mobile | 548.7K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
 | 26 | Horizon Emu | 507.6K | `v4` | PC Emulator |
-| 27 | ARMSX2 | 497.5K | `nightly-20261230` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 436.8K | `v3.8.1` | GameHub |
-| 29 | hakuX | 375.4K | `v1.3.0` | Xbox |
-| 30 | Wb64dev | 315.8K | `v10.2` | Winlator |
-| 31 | X1 BOX | 303.3K | `1.3.6` | Xbox |
-| 32 | NetherSX2-Turnip | 271.1K | `v0.7` | Emulator PS2 |
+| 27 | ARMSX2 | 498.8K | `nightly-20261231` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 436.9K | `v3.8.1` | GameHub |
+| 29 | hakuX | 376.0K | `v1.3.0` | Xbox |
+| 30 | Wb64dev | 315.9K | `v10.2` | Winlator |
+| 31 | X1 BOX | 303.6K | `1.3.6` | Xbox |
+| 32 | NetherSX2-Turnip | 271.2K | `v0.7` | Emulator PS2 |
 | 33 | ExaGear 302 | 199.3K | `v3.0.2.2-egw` | PC Emulator |
 | 34 | Winlator Bionic Stredohiri | 153.2K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 126.9K | `1.17.0` | All In One |
+| 35 | Lemuroid | 127.1K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 105.2K | `v11.1-hotfix2` | Winlator |
 | 37 | Winlator Ref4ik (Drivers/Wine) | 101.5K | `v5` | Drivers |
 | 38 | Winlator Ref4ik | 101.5K | `v5` | Winlator |
 | 39 | Pluvia | 101.4K | `v1.3.2` | PC Emulator |
 | 40 | Winlator X | 87.9K | `v3.0.1-beta` | Winlator |
-| 41 | Steamlator | 76.6K | `1.7` | Winlator |
+| 41 | Steamlator | 76.7K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.7K | `dev8` | Winlator |
 | 43 | Adrenotools Drivers (StevenMXZ) | 53.4K | `v849` | Drivers |
 | 44 | Winlator Honkon | 31.5K | `V11.1` | Winlator |
@@ -69,8 +69,8 @@
 | 56 | Winlator Bionic cjxyz | 0 | `—` | Winlator |
 | 57 | Winlator Brasil | 0 | `—` | Winlator |
 | 58 | MiceWine | 0 | `—` | PC Emulator |
-| 59 | Eden Emulator | 0 | `—` | Nintendo Switch Emulator |
-| 60 | Eden Emulator Nightly | 0 | `—` | Nintendo Switch Emulator |
+| 59 | Eden Emulator | 0 | `v0.2.1` | Nintendo Switch Emulator |
+| 60 | Eden Emulator Nightly | 0 | `v1798585052.276b9eff70` | Nintendo Switch Emulator |
 
 ## Setup
 
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-31T15:10:31.548Z_
+_Last auto-generated: 2026-12-31T21:28:14.821Z_
