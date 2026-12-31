@@ -2,7 +2,7 @@
 
 ![Auto-updated](https://img.shields.io/badge/auto--updated-hourly-26f7ff?style=flat-square)
 ![Projects](https://img.shields.io/badge/projects-60-9b5cff?style=flat-square)
-![Last update](https://img.shields.io/badge/updated-2026-12-30-9dff57?style=flat-square)
+![Last update](https://img.shields.io/badge/updated-2026-12-31-9dff57?style=flat-square)
 
 > Download statistics auto-fetched hourly from GitHub and Gitea release assets.
 > Deploy the static dashboard at `docs/` on GitHub Pages, Netlify, or Vercel.
@@ -25,35 +25,35 @@
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
 | 13 | GameNative | 1.0M | `v1.4.3-prerelease` | GameNative |
 | 14 | Flycast | 1.0M | `v2.7` | Sega Dreamcast |
-| 15 | RPCSX Android | 894.7K | `v20250425` | Emulator PS3 |
-| 16 | Freedreno Turnip CI (whitebelyash) | 890.9K | `tu_v32` | Drivers |
-| 17 | Winlator Coffincolors | 890.5K | `winlator_cmod_update_december_2025` | Winlator |
-| 18 | Winlator Mali | 850.9K | `DXML_SUPPORT` | Winlator |
-| 19 | Freedreno Turnip CI (Weab-chan) | 825.8K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | Dolphin MMJR2 VBI | 824.0K | `U24.07.02-2407` | Nintendo GameCube / Wii |
-| 21 | XoDos | 801.6K | `ark-2` | PC Emulator |
-| 22 | Winlator Afei | 752.4K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | Star (fork) | 697.5K | `2.0` | Winlator |
-| 24 | APS3e | 568.1K | `2.44` | Emulator PS3 |
-| 25 | X360 Mobile | 546.1K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
+| 15 | RPCSX Android | 894.8K | `v20250425` | Emulator PS3 |
+| 16 | Freedreno Turnip CI (whitebelyash) | 891.6K | `tu_v32` | Drivers |
+| 17 | Winlator Coffincolors | 890.6K | `winlator_cmod_update_december_2025` | Winlator |
+| 18 | Winlator Mali | 851.2K | `DXML_SUPPORT` | Winlator |
+| 19 | Freedreno Turnip CI (Weab-chan) | 826.3K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | Dolphin MMJR2 VBI | 824.2K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 21 | XoDos | 801.7K | `ark-2` | PC Emulator |
+| 22 | Winlator Afei | 752.5K | `10.1hotfix-Amod3fix2` | Winlator |
+| 23 | Star (fork) | 699.7K | `2.0` | Winlator |
+| 24 | APS3e | 568.5K | `2.44` | Emulator PS3 |
+| 25 | X360 Mobile | 546.7K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
 | 26 | Horizon Emu | 507.5K | `v4` | PC Emulator |
-| 27 | ARMSX2 | 487.6K | `nightly-20261230` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 436.4K | `v3.8.1` | GameHub |
-| 29 | hakuX | 373.5K | `v1.3.0` | Xbox |
-| 30 | Wb64dev | 315.6K | `v10.2` | Winlator |
-| 31 | X1 BOX | 302.2K | `1.3.6` | Xbox |
-| 32 | NetherSX2-Turnip | 270.7K | `v0.7` | Emulator PS2 |
-| 33 | ExaGear 302 | 199.1K | `v3.0.2.2-egw` | PC Emulator |
-| 34 | Winlator Bionic Stredohiri | 153.0K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 126.2K | `1.17.0` | All In One |
+| 27 | ARMSX2 | 490.8K | `nightly-20261230` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 436.5K | `v3.8.1` | GameHub |
+| 29 | hakuX | 374.1K | `v1.3.0` | Xbox |
+| 30 | Wb64dev | 315.7K | `v10.2` | Winlator |
+| 31 | X1 BOX | 302.6K | `1.3.6` | Xbox |
+| 32 | NetherSX2-Turnip | 270.8K | `v0.7` | Emulator PS2 |
+| 33 | ExaGear 302 | 199.2K | `v3.0.2.2-egw` | PC Emulator |
+| 34 | Winlator Bionic Stredohiri | 153.1K | `26f65e9` | Winlator |
+| 35 | Lemuroid | 126.3K | `1.17.0` | All In One |
 | 36 | Winlator Ajay | 105.2K | `v11.1-hotfix2` | Winlator |
-| 37 | Winlator Ref4ik (Drivers/Wine) | 101.4K | `v5` | Drivers |
-| 38 | Winlator Ref4ik | 101.4K | `v5` | Winlator |
+| 37 | Winlator Ref4ik (Drivers/Wine) | 101.5K | `v5` | Drivers |
+| 38 | Winlator Ref4ik | 101.5K | `v5` | Winlator |
 | 39 | Pluvia | 101.4K | `v1.3.2` | PC Emulator |
 | 40 | Winlator X | 87.9K | `v3.0.1-beta` | Winlator |
 | 41 | Steamlator | 76.6K | `1.7` | Winlator |
 | 42 | Winlator Bionic jhinzuo | 65.7K | `dev8` | Winlator |
-| 43 | Adrenotools Drivers (StevenMXZ) | 53.3K | `v849` | Drivers |
+| 43 | Adrenotools Drivers (StevenMXZ) | 53.4K | `v849` | Drivers |
 | 44 | Winlator Honkon | 31.5K | `V11.1` | Winlator |
 | 45 | Mobox Patched | 22.6K | `Mobox_Patched_3.0` | PC Emulator |
 | 46 | Winlator XR | 16.9K | `winlatorxr_dawn42` | Winlator |
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-30T18:37:25.878Z_
+_Last auto-generated: 2026-12-31T00:15:10.826Z_
