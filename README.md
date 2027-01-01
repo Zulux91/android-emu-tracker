@@ -2,7 +2,7 @@
 
 ![Auto-updated](https://img.shields.io/badge/auto--updated-hourly-26f7ff?style=flat-square)
 ![Projects](https://img.shields.io/badge/projects-60-9b5cff?style=flat-square)
-![Last update](https://img.shields.io/badge/updated-2026-12-31-9dff57?style=flat-square)
+![Last update](https://img.shields.io/badge/updated-2027-01-01-9dff57?style=flat-square)
 
 > Download statistics auto-fetched hourly from GitHub and Gitea release assets.
 > Deploy the static dashboard at `docs/` on GitHub Pages, Netlify, or Vercel.
@@ -24,29 +24,29 @@
 | 11 | Freedreno Turnip CI (StevenMXZ) | 1.6M | `v27.0.0-R4-patch` | Drivers |
 | 12 | Winlator Glibc | 1.0M | `v7.1.5` | Winlator |
 | 13 | Flycast | 1.0M | `v2.7` | Sega Dreamcast |
-| 14 | GameNative | 949.4K | `v1.4.3` | GameNative |
-| 15 | RPCSX Android | 895.2K | `v20250425` | Emulator PS3 |
-| 16 | Freedreno Turnip CI (whitebelyash) | 894.1K | `tu_v32` | Drivers |
+| 14 | GameNative | 952.0K | `v1.4.3` | GameNative |
+| 15 | RPCSX Android | 895.3K | `v20250425` | Emulator PS3 |
+| 16 | Freedreno Turnip CI (whitebelyash) | 894.5K | `tu_v32` | Drivers |
 | 17 | Winlator Coffincolors | 891.1K | `winlator_cmod_update_december_2025` | Winlator |
-| 18 | Winlator Mali | 852.7K | `DXML_SUPPORT` | Winlator |
-| 19 | Freedreno Turnip CI (Weab-chan) | 828.1K | `25.3.0-devel_bbdd688` | Drivers |
-| 20 | Dolphin MMJR2 VBI | 824.7K | `U24.07.02-2407` | Nintendo GameCube / Wii |
+| 18 | Winlator Mali | 852.9K | `DXML_SUPPORT` | Winlator |
+| 19 | Freedreno Turnip CI (Weab-chan) | 828.4K | `25.3.0-devel_bbdd688` | Drivers |
+| 20 | Dolphin MMJR2 VBI | 824.8K | `U24.07.02-2407` | Nintendo GameCube / Wii |
 | 21 | XoDos | 802.1K | `ark-2` | PC Emulator |
 | 22 | Winlator Afei | 752.6K | `10.1hotfix-Amod3fix2` | Winlator |
-| 23 | Star (fork) | 706.5K | `2.0` | Winlator |
-| 24 | APS3e | 569.6K | `2.44` | Emulator PS3 |
-| 25 | X360 Mobile | 548.7K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
+| 23 | Star (fork) | 707.3K | `2.0` | Winlator |
+| 24 | APS3e | 569.8K | `2.44` | Emulator PS3 |
+| 25 | X360 Mobile | 549.1K | `v0.6.7+f394f5d94.11916` | Xbox 360 |
 | 26 | Horizon Emu | 507.6K | `v4` | PC Emulator |
-| 27 | ARMSX2 | 498.8K | `nightly-20261231` | Emulator PS2 |
-| 28 | BannerHub (The412Banner) | 436.9K | `v3.8.1` | GameHub |
-| 29 | hakuX | 376.0K | `v1.3.0` | Xbox |
+| 27 | ARMSX2 | 500.9K | `nightly-20261231` | Emulator PS2 |
+| 28 | BannerHub (The412Banner) | 437.0K | `v3.8.1` | GameHub |
+| 29 | hakuX | 376.4K | `v1.3.0` | Xbox |
 | 30 | Wb64dev | 315.9K | `v10.2` | Winlator |
-| 31 | X1 BOX | 303.6K | `1.3.6` | Xbox |
-| 32 | NetherSX2-Turnip | 271.2K | `v0.7` | Emulator PS2 |
+| 31 | X1 BOX | 303.9K | `1.3.6` | Xbox |
+| 32 | NetherSX2-Turnip | 271.3K | `v0.7` | Emulator PS2 |
 | 33 | ExaGear 302 | 199.3K | `v3.0.2.2-egw` | PC Emulator |
 | 34 | Winlator Bionic Stredohiri | 153.2K | `26f65e9` | Winlator |
-| 35 | Lemuroid | 127.1K | `1.17.0` | All In One |
-| 36 | Winlator Ajay | 105.2K | `v11.1-hotfix2` | Winlator |
+| 35 | Lemuroid | 127.2K | `1.17.0` | All In One |
+| 36 | Winlator Ajay | 105.3K | `v11.1-hotfix2` | Winlator |
 | 37 | Winlator Ref4ik (Drivers/Wine) | 101.5K | `v5` | Drivers |
 | 38 | Winlator Ref4ik | 101.5K | `v5` | Winlator |
 | 39 | Pluvia | 101.4K | `v1.3.2` | PC Emulator |
@@ -60,7 +60,7 @@
 | 47 | GameHub Lite (ItzDFPlayer) | 8.6K | `5.3.5-v2` | GameHub |
 | 48 | WinNative (fork) | 6.6K | `build-2026-06-20` | Winlator |
 | 49 | Upload Grave | 4.1K | `xclipse` | Drivers |
-| 50 | StevenMXZ Contents Cmod | 2.8K | `1.2.0` | Drivers |
+| 50 | StevenMXZ Contents Cmod | 2.9K | `1.2.0` | Drivers |
 | 51 | Winlator Bionic Alexoqool | 2.4K | `2026-05-03` | Winlator |
 | 52 | Winlator Bionic duckyduckG | 1.3K | `8de79b1` | Winlator |
 | 53 | GameHub Lite (J4MCU-builds) | 740 | `V5.1.3` | GameHub |
@@ -140,4 +140,4 @@ Inventing a new category string is fine — it automatically appears as a filter
 - Data updates automatically every hour via GitHub Actions.
 - Projects showing 0 downloads have no public releases or the API was unavailable at last fetch.
 
-_Last auto-generated: 2026-12-31T21:28:14.821Z_
+_Last auto-generated: 2027-01-01T01:59:36.355Z_
